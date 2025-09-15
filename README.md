@@ -65,5 +65,4 @@ All plots were styled with **Seaborn** for better visuals.
 ### Option 2: Run Locally (Requires Python & Jupyter)
 1. Clone the repository:
 ```bash
-git clone https://github.com/your-username/iris-analysis.git
-cd iris-analysis
+git clone https://github.com/Ayla-Abdullahi/wk7-Assignment-Data-Analysis.git
